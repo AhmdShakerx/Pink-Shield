@@ -1,0 +1,6 @@
+{
+  "name": "Pink Shield",
+  "description": "A responsive web application for breast cancer awareness, early detection, and connecting patients with doctors.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
